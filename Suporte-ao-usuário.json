@@ -1,0 +1,824 @@
+{
+  "intents": [
+    {
+      "intent": "adicionar_lista",
+      "examples": [
+        {
+          "text": "adicionar itens"
+        },
+        {
+          "text": "adicionar itens na lista"
+        },
+        {
+          "text": "adicionar kit"
+        },
+        {
+          "text": "adicionar kit na lista"
+        },
+        {
+          "text": "adicionar na lista"
+        },
+        {
+          "text": "adicionar novos produtos"
+        },
+        {
+          "text": "adicionar produtos"
+        },
+        {
+          "text": "adicionar produtos na lista"
+        },
+        {
+          "text": "colocar produtos na lista"
+        },
+        {
+          "text": "Como adicionar novos produtos na lista?"
+        },
+        {
+          "text": "Eu queria adicionar um novo kit na lista."
+        },
+        {
+          "text": "lista"
+        },
+        {
+          "text": "Me ajuda a colocar produtos na lista mensal?"
+        },
+        {
+          "text": "Pode me ajudar a adicionar um novo item na lista?"
+        },
+        {
+          "text": "Quero adicionar novos produtos na lista."
+        }
+      ],
+      "description": "Intenção feita para quando o usuário desejar adicionar um item na sua lista de compras."
+    },
+    {
+      "intent": "agradecimento",
+      "examples": [
+        {
+          "text": "brigadao"
+        },
+        {
+          "text": "divo"
+        },
+        {
+          "text": "legal"
+        },
+        {
+          "text": "Legal, muito obrigado."
+        },
+        {
+          "text": "Muito Obrigado."
+        },
+        {
+          "text": "obg"
+        },
+        {
+          "text": "Obrigado"
+        },
+        {
+          "text": "show"
+        },
+        {
+          "text": "Show, robô"
+        },
+        {
+          "text": "thanks"
+        },
+        {
+          "text": "thank you"
+        },
+        {
+          "text": "top"
+        },
+        {
+          "text": "valeu"
+        },
+        {
+          "text": "Valeu, robô"
+        },
+        {
+          "text": "yeah"
+        }
+      ],
+      "description": "Intenção destinada ao agradecimento de usuário."
+    },
+    {
+      "intent": "entrega_produtos",
+      "examples": [
+        {
+          "text": "Em quantos dias meus produtos chegam?"
+        },
+        {
+          "text": "entrega quando"
+        },
+        {
+          "text": "Estou preocupado com os meus produtos, qual a estimativa de entrega"
+        },
+        {
+          "text": "meus produtos chegam quando"
+        },
+        {
+          "text": "Os meus produtos vão chegar mesmo?"
+        },
+        {
+          "text": "os produtos sao entregues quando"
+        },
+        {
+          "text": "Qual o prazo de entrega?"
+        },
+        {
+          "text": "quando chega"
+        },
+        {
+          "text": "quando eh feita a entrega"
+        },
+        {
+          "text": "quando entrega"
+        },
+        {
+          "text": "Quando meus produtos chegam?"
+        },
+        {
+          "text": "quando vai ser entregue"
+        },
+        {
+          "text": "quantos dias para a entrega"
+        },
+        {
+          "text": "quantos dias para os produtos chegarem"
+        },
+        {
+          "text": "quantos dias pra chegar"
+        }
+      ],
+      "description": "Intenções referentes à dúvidas sobre a entrega dos produtos"
+    },
+    {
+      "intent": "instalacao_produto",
+      "examples": [
+        {
+          "text": "colocar na minha casa"
+        },
+        {
+          "text": "colocar o sensor"
+        },
+        {
+          "text": "Como instalo o produto?"
+        },
+        {
+          "text": "fazer instalacao"
+        },
+        {
+          "text": "fazer instalacao do prroduto"
+        },
+        {
+          "text": "Gostaria de instalar o produto."
+        },
+        {
+          "text": "instalação do produto"
+        },
+        {
+          "text": "instalar na minha casa"
+        },
+        {
+          "text": "instalar o produto"
+        },
+        {
+          "text": "instalar o produto na minha casa"
+        },
+        {
+          "text": "instalar o sensor na minha casa"
+        },
+        {
+          "text": "instalar sensor"
+        },
+        {
+          "text": "Quero colocar em casa."
+        },
+        {
+          "text": "quero instalar o produto"
+        },
+        {
+          "text": "Vocês fazem a instalação dos sensores?"
+        }
+      ],
+      "description": "Intenção destinada a instalação do produto."
+    }
+  ],
+  "entities": [
+    {
+      "entity": "categoria_produto",
+      "values": [
+        {
+          "type": "synonyms",
+          "value": "Chocolates",
+          "synonyms": [
+            "barra de chocolate",
+            "bombons",
+            "chocolate",
+            "trufas"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "Mercearia",
+          "synonyms": [
+            "armazém",
+            "conveniência",
+            "mercado",
+            "supermercado"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "Padaria",
+          "synonyms": [
+            "padoca",
+            "Panificadora",
+            "pao",
+            "pão"
+          ]
+        }
+      ],
+      "fuzzy_match": true
+    },
+    {
+      "entity": "cidade",
+      "values": [
+        {
+          "type": "synonyms",
+          "value": "Espírito Santo",
+          "synonyms": [
+            "es",
+            "espirito santo",
+            "Vila Velha",
+            "Vitória"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "Minas Gerais",
+          "synonyms": [
+            "belo horizonte",
+            "bh",
+            "mg",
+            "minas"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "Rio de Janeiro",
+          "synonyms": [
+            "cidade do rio",
+            "copacabana",
+            "rio",
+            "rj"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "São Paulo",
+          "synonyms": [
+            "Guarulhos",
+            "sampa",
+            "sao paulo",
+            "sp"
+          ]
+        }
+      ],
+      "fuzzy_match": true
+    },
+    {
+      "entity": "sim_nao",
+      "values": [
+        {
+          "type": "synonyms",
+          "value": "Não",
+          "synonyms": [
+            "n",
+            "nao",
+            "nao quero",
+            "naum",
+            "negativo",
+            "no",
+            "nope"
+          ]
+        },
+        {
+          "type": "synonyms",
+          "value": "sim",
+          "synonyms": [
+            "beleza",
+            "claro",
+            "de acordo",
+            "ok",
+            "perfeito",
+            "s",
+            "simm",
+            "ss",
+            "tudo bem"
+          ]
+        }
+      ],
+      "fuzzy_match": true
+    },
+    {
+      "entity": "sys-currency",
+      "values": []
+    }
+  ],
+  "metadata": {
+    "api_version": {
+      "major_version": "v2",
+      "minor_version": "2018-11-08"
+    }
+  },
+  "dialog_nodes": [
+    {
+      "type": "standard",
+      "title": "Bem-vindo",
+      "output": {
+        "generic": [
+          {
+            "title": "Seja bem-vindo ao chat de Suporte ao Usuário.",
+            "source": "https://www.desktop.com.br/blog/wp-content/uploads/2023/09/Entenda-o-que-e-uma-casa-inteligente.jpg",
+            "response_type": "image"
+          },
+          {
+            "values": [
+              {
+                "text": "Posso te ajudar com a instalação do nosso sensor na sua casa, adicionar um item na sua lista de compras, ou com a entrega dos produtos que foram pedidos. Qual opção você está procurando?"
+              },
+              {
+                "text": "Você deseja ajuda com a instalação do sensor, item para a lista ou com a entrega de produtos?"
+              },
+              {
+                "text": "Como posso te ajudar? Você precisa de ajuda com  a instalação do sensor, item para a lista ou com a entrega de produtos?"
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "random"
+          }
+        ]
+      },
+      "metadata": {
+        "_customization": {
+          "mcr": false
+        }
+      },
+      "conditions": "welcome",
+      "dialog_node": "Bem-vindo"
+    },
+    {
+      "type": "standard",
+      "title": "Em outros casos",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "Eu não entendi. Você pode tentar reformular a frase."
+              },
+              {
+                "text": "Você pode reformular sua afirmação? Eu não estou entendendo."
+              },
+              {
+                "text": "Eu não entendi o sentido."
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "conditions": "anything_else",
+      "dialog_node": "Em outros casos",
+      "previous_sibling": "node_8_1777504131673",
+      "disambiguation_opt_out": true
+    },
+    {
+      "type": "event_handler",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "Não consegui localizar a  categoria do produto, pode  repetir de outra maneira por  favor?"
+              }
+            ],
+            "response_type": "text"
+          }
+        ]
+      },
+      "parent": "slot_2_1777570289879",
+      "event_name": "nomatch",
+      "dialog_node": "handler_10_1777570448056",
+      "previous_sibling": "handler_6_1777570289880"
+    },
+    {
+      "type": "event_handler",
+      "output": {},
+      "parent": "slot_2_1777570528648",
+      "context": {
+        "currency": "@sys-currency"
+      },
+      "conditions": "@sys-currency",
+      "event_name": "input",
+      "dialog_node": "handler_10_1777570528650"
+    },
+    {
+      "type": "event_handler",
+      "output": {},
+      "parent": "slot_2_1777570289879",
+      "context": {
+        "categoria_produto": "@categoria_produto"
+      },
+      "conditions": "@categoria_produto",
+      "event_name": "input",
+      "dialog_node": "handler_1_1777570289880"
+    },
+    {
+      "type": "event_handler",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "Para qual estado deseja a instalação?"
+              }
+            ],
+            "response_type": "text"
+          }
+        ]
+      },
+      "parent": "slot_6_1777571011760",
+      "event_name": "focus",
+      "dialog_node": "handler_1_1777571011761",
+      "previous_sibling": "handler_9_1777571011761"
+    },
+    {
+      "type": "event_handler",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "Não consegui identificar o valor, pode repetir por favor?"
+              }
+            ],
+            "response_type": "text"
+          }
+        ]
+      },
+      "parent": "slot_2_1777570528648",
+      "event_name": "nomatch",
+      "dialog_node": "handler_4_1777570563639",
+      "previous_sibling": "handler_6_1777570528650"
+    },
+    {
+      "type": "event_handler",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "Não consegui identificar o  estado, pode repetir de uma maneira diferente, por favor?"
+              }
+            ],
+            "response_type": "text"
+          }
+        ]
+      },
+      "parent": "slot_6_1777571011760",
+      "event_name": "nomatch",
+      "dialog_node": "handler_5_1777571303763",
+      "previous_sibling": "handler_1_1777571011761"
+    },
+    {
+      "type": "event_handler",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "Maravilha, qual a  categoria de produtos?"
+              }
+            ],
+            "response_type": "text"
+          }
+        ]
+      },
+      "parent": "slot_2_1777570289879",
+      "event_name": "focus",
+      "dialog_node": "handler_6_1777570289880",
+      "previous_sibling": "handler_1_1777570289880"
+    },
+    {
+      "type": "event_handler",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "E até quanto pretende  gastar nesse kit?"
+              }
+            ],
+            "response_type": "text"
+          }
+        ]
+      },
+      "parent": "slot_2_1777570528648",
+      "event_name": "focus",
+      "dialog_node": "handler_6_1777570528650",
+      "previous_sibling": "handler_10_1777570528650"
+    },
+    {
+      "type": "event_handler",
+      "output": {},
+      "parent": "slot_6_1777571011760",
+      "context": {
+        "cidade": "@cidade"
+      },
+      "conditions": "@cidade",
+      "event_name": "input",
+      "dialog_node": "handler_9_1777571011761"
+    },
+    {
+      "type": "frame",
+      "title": "Adicionar Lista v2",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "Excelente, posso adicionar um kit de $categoria_produto de até $currency reais na sua lista?"
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "conditions": "#adicionar_lista",
+      "dialog_node": "node_1_1777570262340",
+      "previous_sibling": "Bem-vindo"
+    },
+    {
+      "type": "standard",
+      "title": "Negativo",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "Ok, vou reiniciar seu atendimento"
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "parent": "node_1_1777570262340",
+      "next_step": {
+        "behavior": "jump_to",
+        "selector": "body",
+        "dialog_node": "Bem-vindo"
+      },
+      "conditions": "@sim_nao:Não",
+      "dialog_node": "node_2_1777570760277",
+      "previous_sibling": "node_8_1777570714823"
+    },
+    {
+      "type": "standard",
+      "title": "Entrega de Produtos",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "Seus produtos chegarão na sua casa até 3 dias antes do estoque da sua despensa acabar :) "
+              },
+              {
+                "text": "Em até 3 dias antes dos produtos atuais acabarem."
+              },
+              {
+                "text": "Vai chegar rapidinho, pode ficar em paz que não vai acabar :). \nChega em até 3 dias antes deles acabarem."
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "conditions": "#entrega_produtos",
+      "digress_in": "does_not_return",
+      "dialog_node": "node_4_1777572492036",
+      "previous_sibling": "node_7_1777570830207"
+    },
+    {
+      "type": "frame",
+      "title": "Instalar Produto v2",
+      "metadata": {
+        "_customization": {
+          "mcr": true
+        }
+      },
+      "conditions": "#instalacao_produto",
+      "dialog_node": "node_7_1777570830207",
+      "previous_sibling": "node_1_1777570262340"
+    },
+    {
+      "type": "standard",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "Obrigado pela preferência."
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "conditions": "#agradecimento",
+      "digress_in": "does_not_return",
+      "dialog_node": "node_8_1777504131673",
+      "previous_sibling": "node_4_1777572492036"
+    },
+    {
+      "type": "standard",
+      "title": "Positivo",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "Já adicionei seu kit na lista ☺"
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "parent": "node_1_1777570262340",
+      "conditions": "@sim_nao:sim",
+      "dialog_node": "node_8_1777570714823"
+    },
+    {
+      "type": "response_condition",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "Em RJ instalamos em até 20 dias úteis.."
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "parent": "node_7_1777570830207",
+      "conditions": "@cidade:(Rio de Janeiro)",
+      "dialog_node": "response_10_1777571951522",
+      "previous_sibling": "response_5_1777571925322"
+    },
+    {
+      "type": "response_condition",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "Em MG instalamos em até 15 dias úteis.."
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "parent": "node_7_1777570830207",
+      "conditions": "@cidade:(Minas Gerais)",
+      "dialog_node": "response_3_1777571901281",
+      "previous_sibling": "response_9_1777571023280"
+    },
+    {
+      "type": "response_condition",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "Em ES instalamos em até 6 dias úteis.."
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "parent": "node_7_1777570830207",
+      "conditions": "@cidade:(Espírito Santo)",
+      "dialog_node": "response_5_1777571925322",
+      "previous_sibling": "response_3_1777571901281"
+    },
+    {
+      "type": "response_condition",
+      "output": {
+        "generic": [
+          {
+            "title": "Seja bem-vindo ao chat de Suporte ao Usuário da CasaAbastecida.",
+            "source": "https://www.desktop.com.br/blog/wp-content/uploads/2023/09/Entenda-o-que-e-uma-casa-inteligente.jpg",
+            "description": "Você deseja ajuda com: Instalar sensor na sua casa, adicionar um item na sua lista de supermercado ou na previsão de entrega dos seus produtos?",
+            "response_type": "image"
+          },
+          {
+            "title": "Olá, estou aqui para te dar suporte com a CasaAbastecida! Como poss",
+            "source": "https://revistaoeste.com/oestegeral/wp-content/uploads/2026/02/smart-home_1772123320214-1024x576.jpg",
+            "description": "Você deseja ajuda com: Instalar sensor na sua casa, adicionar um item na sua lista de supermercado ou na previsão de entrega dos seus produtos?",
+            "response_type": "image"
+          },
+          {
+            "title": "Oie, sou o assistente da CasaAbastecida, estou aqui para te dar suporte",
+            "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlauQ3ejGNJ6jGICfOgpss6vPfHIee5sKn8A&s",
+            "description": "Você deseja ajuda com: Instalar sensor na sua casa, adicionar um item na sua lista de supermercado ou na previsão de entrega dos seus produtos?",
+            "response_type": "image"
+          }
+        ]
+      },
+      "parent": "Bem-vindo",
+      "disabled": true,
+      "conditions": "welcome",
+      "dialog_node": "response_7_1777575884678"
+    },
+    {
+      "type": "response_condition",
+      "output": {
+        "generic": [
+          {
+            "values": [
+              {
+                "text": "Em SP instalamos em até 10 dias úteis.."
+              }
+            ],
+            "response_type": "text",
+            "selection_policy": "sequential"
+          }
+        ]
+      },
+      "parent": "node_7_1777570830207",
+      "conditions": "@cidade:(São Paulo)",
+      "dialog_node": "response_9_1777571023280"
+    },
+    {
+      "type": "slot",
+      "output": {},
+      "parent": "node_1_1777570262340",
+      "variable": "$categoria_produto",
+      "dialog_node": "slot_2_1777570289879",
+      "previous_sibling": "node_2_1777570760277"
+    },
+    {
+      "type": "slot",
+      "output": {},
+      "parent": "node_1_1777570262340",
+      "variable": "$currency",
+      "dialog_node": "slot_2_1777570528648",
+      "previous_sibling": "slot_2_1777570289879"
+    },
+    {
+      "type": "slot",
+      "output": {},
+      "parent": "node_7_1777570830207",
+      "variable": "$cidade",
+      "dialog_node": "slot_6_1777571011760",
+      "previous_sibling": "response_10_1777571951522"
+    }
+  ],
+  "counterexamples": [],
+  "system_settings": {
+    "disambiguation": {
+      "prompt": "Você quis dizer:",
+      "enabled": true,
+      "randomize": true,
+      "max_suggestions": 5,
+      "suggestion_text_policy": "title",
+      "none_of_the_above_prompt": "Nenhuma das anteriores",
+      "use_connect_to_support_prompt": "Connect to support",
+      "single_answer_clarification_prompt": "Something else"
+    },
+    "human_agent_assist": {
+      "prompt": "Você quis dizer:"
+    }
+  },
+  "learning_opt_out": false,
+  "language": "pt-br",
+  "description": "Essa Skill vai ajudar o cliente a entender sobre as entregas e prazos.",
+  "name": "Suporte ao usuário"
+}
